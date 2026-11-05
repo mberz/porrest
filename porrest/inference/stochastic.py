@@ -134,8 +134,8 @@ def likelihood_function_fluid_parameters(
                 priors['porosity'],
                 priors['tortuosity'],
                 priors['viscous_permeability'],
-                priors['thermal_length'],
                 priors['viscous_length'],
+                priors['thermal_length'],
                 rho_0, Pr, eta, gamma, P_stat,
             )
         elif eq_fluid_model in ['JCAL', 'Horoshenkov']:
@@ -145,8 +145,8 @@ def likelihood_function_fluid_parameters(
                 priors['tortuosity'],
                 priors['viscous_permeability'],
                 priors['thermal_permeability'],
-                priors['thermal_length'],
                 priors['viscous_length'],
+                priors['thermal_length'],
                 rho_0, Pr, eta, gamma, P_stat,
             )
         elif eq_fluid_model == 'Miki':
